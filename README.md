@@ -7,8 +7,6 @@
 
 **my ponies in ***pony town*** are getting copied without my permission. to tell if someone's actually me or not, know that i ALWAYS have my github connected to my ponies !! . . . also adding: please let me know if you see a copy of me, because again, i do NOT give ANYONE the permission to impersonate/copy me.**
 
-![teehee](https://github.com/Chefbecookin/Chefbecookin/blob/main/74ea79a32a06aa9e81fd886c8a48ae95.gif)
-
 ![plaguedrblinkie](https://github.com/Chefbecookin/Chefbecookin/blob/main/0276-washhands.gif)
 
 ![jimmy](https://github.com/Chefbecookin/Chefbecookin/blob/main/writing-jimmy-valmer.gif)
