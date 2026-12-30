@@ -10,5 +10,7 @@
 ![plaguedrblinkie](https://github.com/Chefbecookin/Chefbecookin/blob/main/0276-washhands.gif)
 
 ![jimmy](https://github.com/Chefbecookin/Chefbecookin/blob/main/writing-jimmy-valmer.gif)
-![eric](https://github.com/Chefbecookin/Chefbecookin/blob/main/south-park.gif)
 ![nathan](https://github.com/Chefbecookin/Chefbecookin/blob/main/oh-boy-nathan%20(1).gif)
+
+![eric](https://github.com/Chefbecookin/Chefbecookin/blob/main/south-park.gif)
+![professorchaos](https://github.com/Chefbecookin/Chefbecookin/blob/main/laughing-butters-stotch.gif)
