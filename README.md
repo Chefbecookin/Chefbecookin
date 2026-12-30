@@ -12,5 +12,8 @@
 ![jimmy](https://github.com/Chefbecookin/Chefbecookin/blob/main/writing-jimmy-valmer.gif)
 ![nathan](https://github.com/Chefbecookin/Chefbecookin/blob/main/oh-boy-nathan%20(1).gif)
 
+![clyde](https://github.com/Chefbecookin/Chefbecookin/blob/main/sure-bro-clyde-donovan.gif)
 ![eric](https://github.com/Chefbecookin/Chefbecookin/blob/main/south-park.gif)
+
+
 ![professorchaos](https://github.com/Chefbecookin/Chefbecookin/blob/main/laughing-butters-stotch.gif)
